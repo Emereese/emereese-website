@@ -1,6 +1,6 @@
 # emereese-website
 
-Source for [emereese.com](https://emereese.com), the website of Emereese LLC (data and AI consulting by Kris Kormu).
+Source for [emereese.com](https://emereese.com), the website of Emereese LLC (one-on-one business consulting by Kris Kormu).
 
 Two static pages served by GitHub Pages. No build step: edit the files and push to `main`.
 
